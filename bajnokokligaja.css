@@ -1,0 +1,17 @@
+h1 {
+    text-align: center;
+}
+
+body {
+    background-image: url(hatter.jpg);
+    background-size: cover;
+    color: white;
+}
+
+td,th {
+    border: 2px solid white;
+}
+
+table {
+    border-collapse: collapse;
+}
