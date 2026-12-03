@@ -1,9 +1,18 @@
 h1 {
     text-align: center;
+    text-decoration: underline;
+}
+
+h2 {
+    text-decoration: underline;
+}
+
+h4 {
+    text-decoration: underline;
 }
 
 body {
-    background-image: url(hatter.jpg);
+    background-image: url(hatter\(gemini\).webp);
     background-size: cover;
     color: white;
 }
@@ -19,4 +28,8 @@ table {
 
 .float {
     float: right;
+}
+
+.trofea {
+    height: 500px;
 }
