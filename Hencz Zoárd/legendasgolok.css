@@ -3,3 +3,26 @@ body {
     background-size: cover;
     color: white;
 }
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 45px;
+}
+
+h2 {
+    text-decoration: underline;
+    font-size: 35px;
+}
+
+.floatright {
+    float: right;
+}
+
+.messi {
+    height: 500px;
+}
+
+.nagybetu {
+    font-size: 20px;
+}

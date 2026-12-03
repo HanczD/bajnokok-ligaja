@@ -1,14 +1,17 @@
 h1 {
     text-align: center;
     text-decoration: underline;
+    font-size: 45px;
 }
 
 h2 {
     text-decoration: underline;
+    font-size: 35px;
 }
 
 h4 {
     text-decoration: underline;
+    font-size: 25px;
 }
 
 body {
@@ -32,4 +35,8 @@ table {
 
 .trofea {
     height: 500px;
+}
+
+.nagybetu {
+    font-size: 20px;
 }
