@@ -7,6 +7,21 @@ div{
 img{
     text-align:justify;
     float:right;
+    clear:both;
     margin-right:auto;
     width:200px;
 }
+.nemjo{
+    width:200px;
+    float:left;
+    margin-top:40px;
+}
+.jobb{
+    text-align:right;
+    float:right;
+}
+.liverpool{
+    text-align:right;
+    float:right;
+    margin-right:20px;
+}  
