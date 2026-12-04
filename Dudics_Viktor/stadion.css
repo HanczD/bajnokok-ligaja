@@ -1,5 +1,6 @@
 body {
     background-image: url(hatter\(gemini\).webp);
+    background-size: cover;
 }
 
 h1 {
@@ -8,7 +9,7 @@ h1 {
 }
 
 #div {
-    max-width: 500pt;
+    max-width: 600pt;
     max-height: 800pt;
     background-color: rgb(6, 45, 95);
     margin-left: auto;
@@ -19,15 +20,27 @@ h1 {
      font-style: italic;
      font-size: 18pt;
      color: white;
+     border: 5px solid white;
 }
 
 
 img {
     height: 300px;
     
+    
+}
+div img {
+    border: 2px solid white;
+    height: 300px;
 }
 .logok {
     float: left;
-    margin-left: 150px;
-     margin-top: 80px
+    margin-left: 120px;
+    margin-top: 170px
+
 }
+.mezek {
+    float:right;
+    margin-right: 150px;
+    margin-top: 140px
+ }
