@@ -23,6 +23,7 @@ body {
 td,th {
     border: 2px solid white;
     text-align: center;
+    font-size: 18px;
 }
 
 table {
@@ -39,4 +40,8 @@ table {
 
 .nagybetu {
     font-size: 20px;
+}
+
+img {
+    border: 5px solid white;
 }
