@@ -25,3 +25,15 @@ img{
     float:right;
     margin-right:20px;
 }  
+.rossszmeret{
+    width:350px;
+}
+
+.jobbszoveg{
+    clear:left
+}
+body{
+    background-image: url(hatter.png);
+    background-size: cover;
+    color:white;
+}
