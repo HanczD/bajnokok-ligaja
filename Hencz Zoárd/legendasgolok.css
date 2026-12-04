@@ -19,10 +19,32 @@ h2 {
     float: right;
 }
 
-.messi {
+.floatleft {
+    float: left;
+}
+
+.kep {
     height: 500px;
 }
 
 .nagybetu {
     font-size: 20px;
 }
+
+img {
+    border: 5px solid white;
+    margin: 10px;
+}
+
+div {
+    clear: both;
+    margin: 20px;
+}
+
+.kepkozep {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
