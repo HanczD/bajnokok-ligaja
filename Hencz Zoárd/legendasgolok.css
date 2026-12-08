@@ -38,13 +38,14 @@ img {
 
 div {
     clear: both;
-    margin: 20px;
+    margin-bottom: 100px;
 }
 
 .kepkozep {
     display: block;
     margin-left: auto;
     margin-right: auto;
+    height: 250px;
     
 }
 
