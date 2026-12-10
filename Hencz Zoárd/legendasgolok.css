@@ -1,6 +1,5 @@
 body {
     background-image: url(hatter\(gemini\).webp);
-    background-size: cover;
     color: white;
 }
 
@@ -13,6 +12,10 @@ h1 {
 h2 {
     text-decoration: underline;
     font-size: 35px;
+}
+
+a {
+    color: white;
 }
 
 .floatright {
@@ -36,16 +39,16 @@ img {
     margin: 10px;
 }
 
-div {
-    clear: both;
-    margin-bottom: 100px;
-}
-
 .kepkozep {
     display: block;
     margin-left: auto;
     margin-right: auto;
     height: 250px;
     
+}
+
+.divmargo {
+    margin-top: 100px;
+    clear: both;
 }
 
