@@ -17,8 +17,8 @@ img{
     margin-top:40px;
 }
 .jobb{
-    text-align:right;
-    float:right;
+    text-align:left;
+    float:left;
 }
 .liverpool{
     text-align:right;
@@ -30,10 +30,21 @@ img{
 }
 
 .jobbszoveg{
-    clear:left
+    clear:right;
+    float:right;
 }
 body{
     background-image: url(hatter.png);
     background-size: cover;
     color:white;
+}
+table{
+    border: 1px solid white;
+    border-collapse: collapse;
+    width: 50%;
+    text-align: center;
+    clear: both;
+}
+td, th{
+    border: 1px solid white;
 }
