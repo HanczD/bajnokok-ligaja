@@ -16,7 +16,6 @@ h4 {
 
 body {
     background-image: url(hatter\(gemini\).webp);
-    background-size: cover;
     color: white;
 }
 
@@ -30,7 +29,7 @@ table {
     border-collapse: collapse; 
 }
 
-.float {
+.floatright {
     float: right;
 }
 
@@ -44,4 +43,16 @@ table {
 
 img {
     border: 5px solid white;
+}
+
+.kepalairas {
+   margin-top: 100px;
+   clear: none;
+   text-align: center;
+}
+
+.divmargo {
+    margin-top: 100px;
+    clear: none;
+    text-align: center;
 }
