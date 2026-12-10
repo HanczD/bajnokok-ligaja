@@ -1,6 +1,6 @@
 body {
     background-image: url(hatter\(gemini\).webp);
-    background-size: cover;
+   
 }
 
 h1 {
@@ -42,5 +42,13 @@ div img {
 .mezek {
     float:right;
     margin-right: 150px;
-    margin-top: 140px
+    margin-top: 160px
  }
+
+
+hr {
+    margin-bottom: 70px;
+    height: 20px;
+    background-color: rgb(25, 44, 156);
+    border: solid rgb(255, 255, 255) 3px;
+}
