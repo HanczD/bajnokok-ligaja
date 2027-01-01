@@ -1,0 +1,87 @@
+body {
+    background-image: url("hatter(gemini).webp");
+}
+
+#div {
+    max-width: 600pt;
+    max-height: 800pt;
+    background-color: rgb(6, 45, 95);
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 80px;
+    text-align: center;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 35pt;
+    color: white;
+    border: 5px solid white;
+    border-radius: 15px;
+    
+}
+
+
+.nagy {
+    width: 90%;
+    height: 1000px;
+    border: 5px solid rgb(255, 255, 255);
+    margin: auto;
+    background-color: rgb(6, 45, 95);
+    background-image: url("https://i.pinimg.com/1200x/f2/1a/46/f21a464b195c87f069b79d61bd189df4.jpg");
+    background-size: cover;
+    font-weight: bold;
+     font-style: italic;
+     font-size: 18pt;
+     border-radius: 15px;
+     margin-bottom: 200px;
+     
+}
+
+.bal {
+    width: 45%;
+    float: left;
+    text-align: center;
+    
+}
+
+.jobb {
+    width: 45%;
+    float: right;
+    text-align: center;
+}
+
+img {
+    width: 400px;
+    height: 400px;
+    border-radius: 15px;
+    margin-top: 20px;
+    border: 5px solid rgb(255, 255, 255);
+}
+h2 {
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 25pt;
+     margin-left: 20px;
+    margin-right: 20px;
+    font-style: normal;
+    margin-bottom: 100px;
+}
+p {
+     font-size: 17px;
+    color: white;
+    font-weight: normal;
+    font-style: normal;
+    line-height: 1.2;
+    text-align: justify;
+    padding: 10px;
+}
+.szoveg {
+    background-color: #102f55;
+    border: 2px solid white;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 20px;
+    box-shadow: 0px 0px 10px black;
+    margin-left: 20px;
+    margin-right: 20px;
+    max-height: 400px;
+}
